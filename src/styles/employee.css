@@ -1,0 +1,42 @@
+.employee-bg{
+min-height:100vh;
+background: linear-gradient(135deg,#667eea,#764ba2,#ff6a00);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.employee-card{
+width:600px;
+padding:25px;   /* reduced from 35px */
+border-radius:18px;
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+border:1px solid rgba(255,255,255,0.3);
+}
+
+.modern-input{
+border-radius:8px;
+padding:10px;   /* reduced input height */
+border:none;
+}
+
+.modern-input:focus{
+box-shadow:0 0 8px rgba(0,123,255,0.6);
+}
+
+.register-btn{
+background: linear-gradient(45deg,#ff512f,#dd2476);
+border:none;
+color:white;
+font-weight:bold;
+padding:10px;   /* reduced button height */
+border-radius:8px;
+transition:0.3s;
+}
+
+.register-btn:hover{
+transform:scale(1.05);
+background: linear-gradient(45deg,#00c9ff,#92fe9d);
+}

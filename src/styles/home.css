@@ -1,0 +1,80 @@
+/* Body / Background */
+.home-bg {
+  min-height: 100vh;
+  background-color: #0f4478; /* light neutral background */
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+  color: #333;
+}
+
+/* Dashboard Title */
+.dashboard-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+/* Dashboard Cards Container */
+.dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Individual Card */
+.dashboard-card {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Hover */
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+/* Card Header / Icon */
+.dashboard-card .card-icon {
+  font-size: 2rem;
+  color: #4f46e5; /* primary accent color */
+  margin-bottom: 15px;
+}
+
+/* Card Title */
+.dashboard-card h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* Card Description / Subtext */
+.dashboard-card p {
+  font-size: 0.95rem;
+  color: #6b7280; /* gray text for sub info */
+  line-height: 1.4;
+}
+
+/* Card Stats Number (optional) */
+.dashboard-card .stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 10px;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .dashboard-container {
+    grid-template-columns: 1fr;
+  }
+}

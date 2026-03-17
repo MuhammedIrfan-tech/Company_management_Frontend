@@ -1,0 +1,46 @@
+.employee-display-bg{
+  min-height:100vh;
+  background: linear-gradient(135deg,#1e3c72,#2a5298);
+  padding:40px 0;
+}
+
+/* Employee Card */
+.employee-card{
+  position:relative;
+  padding:25px;
+  border-radius:18px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  border:1px solid rgba(255,255,255,0.25);
+  text-align:center;
+  transition:0.3s ease;
+  height:100%;
+}
+
+/* Hover Effect */
+.employee-card:hover{
+  transform: translateY(-8px);
+  box-shadow:0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* Employee Image */
+.employee-img{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid rgba(255,255,255,0.6);
+  margin-bottom:10px;
+}
+
+/* Make columns equal */
+.row.g-4 > div{
+  display:flex;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .employee-card{
+    padding:20px;
+  }
+}
